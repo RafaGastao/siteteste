@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teste — Sites e sistemas sob medida</title>
+  <meta name="description" content="Criamos sites, landing pages e sistemas web sob medida para pequenos negócios." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo" id="topo">
+    <div class="container topo-barra">
+      <a href="#inicio" class="marca" aria-label="Teste, voltar ao início">
+        <span class="marca-icone" aria-hidden="true">&lt;/&gt;</span>
+        <span>Teste<span class="ponto">.</span></span>
+      </a>
+      <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span>
+      </button>
+      <nav class="menu" id="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#processo">Como trabalhamos</a>
+        <a href="#contato" class="botao botao-pequeno">Fale com a gente</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- INÍCIO -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grade">
+        <div class="hero-texto">
+          <p class="etiqueta"><span class="pulso"></span> Agenda aberta para novos projetos</p>
+          <h1>Sites e sistemas que <em>trabalham</em> pelo seu negócio.</h1>
+          <p class="hero-sub">Criamos sites, landing pages e sistemas web sob medida — do visual à parte que ninguém vê, mas que faz tudo funcionar.</p>
+          <div class="hero-acoes">
+            <a href="#projetos" class="botao">Ver projetos</a>
+            <a href="#contato" class="botao botao-contorno">Pedir orçamento</a>
+          </div>
+          <ul class="hero-numeros">
+            <li><strong>4</strong><span>projetos entregues</span></li>
+            <li><strong>100%</strong><span>responsivos</span></li>
+            <li><strong>Sob medida</strong><span>nada de template pronto</span></li>
+          </ul>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="janela janela-tras"><img src="img/estoque-1.jpg" alt="" /></div>
+          <div class="janela janela-frente">
+            <div class="janela-barra"><i></i><i></i><i></i></div>
+            <img src="img/autoclean-1.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="secao" id="servicos">
+      <div class="container">
+        <header class="secao-cabecalho">
+          <p class="sobretitulo">O que fazemos</p>
+          <h2>Do primeiro site ao sistema da sua empresa</h2>
+        </header>
+        <div class="grade-servicos">
+          <article class="servico">
+            <div class="servico-icone" aria-hidden="true">◎</div>
+            <h3>Sites institucionais</h3>
+            <p>Uma vitrine profissional para sua empresa ser encontrada e passar confiança.</p>
+          </article>
+          <article class="servico">
+            <div class="servico-icone" aria-hidden="true">↗</div>
+            <h3>Landing pages</h3>
+            <p>Páginas focadas em vender um produto, captar contatos ou divulgar uma campanha.</p>
+          </article>
+          <article class="servico">
+            <div class="servico-icone" aria-hidden="true">▦</div>
+            <h3>Sistemas web</h3>
+            <p>Controle de estoque, cadastros, agendamentos e painéis com login e banco de dados.</p>
+          </article>
+          <article class="servico">
+            <div class="servico-icone" aria-hidden="true">⟳</div>
+            <h3>Publicação e suporte</h3>
+            <p>Colocamos tudo no ar e acompanhamos depois, com ajustes e melhorias.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="secao secao-projetos" id="projetos">
+      <div class="container">
+        <header class="secao-cabecalho">
+          <p class="sobretitulo">Portfólio</p>
+          <h2>Projetos que já entregamos</h2>
+          <p>Clique nas imagens para ver mais telas de cada projeto.</p>
+        </header>
+
+        <article class="projeto">
+          <button class="projeto-imagem" data-galeria="estoque" aria-label="Ver telas do Controle de Estoque">
+            <img src="img/estoque-1.jpg" alt="Painel do sistema de controle de estoque do restaurante Casa de Madeira" loading="lazy" />
+            <span class="ver-mais">Ver telas</span>
+          </button>
+          <div class="projeto-info">
+            <p class="projeto-tipo">Sistema web · Restaurante</p>
+            <h3>Casa de Madeira — Controle de Estoque</h3>
+            <p>Sistema para o restaurante saber o que tem na cozinha e o que precisa comprar. Registra entradas e saídas de ingredientes e avisa quando algo está acabando.</p>
+            <ul class="destaques">
+              <li>Alertas de estoque baixo e produtos zerados</li>
+              <li>Histórico completo de movimentações</li>
+              <li>Acesso protegido com login de administrador</li>
+            </ul>
+            <ul class="tags"><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>JavaScript</li></ul>
+          </div>
+        </article>
+
+        <article class="projeto projeto-invertido">
+          <button class="projeto-imagem" data-galeria="fornecedores" aria-label="Ver telas do sistema de Fornecedores">
+            <img src="img/fornecedores-1.jpg" alt="Tela de cadastro de fornecedores do restaurante Casa de Madeira" loading="lazy" />
+            <span class="ver-mais">Ver telas</span>
+          </button>
+          <div class="projeto-info">
+            <p class="projeto-tipo">Sistema web · Restaurante</p>
+            <h3>Casa de Madeira — Fornecedores</h3>
+            <p>Organiza os contatos dos fornecedores, compara produtos e preços e guarda avaliações de cada entrega, ajudando o restaurante a escolher melhor com quem comprar.</p>
+            <ul class="destaques">
+              <li>Comparação de preços por produto e unidade</li>
+              <li>Avaliação de qualidade, pontualidade e atendimento</li>
+              <li>Busca, filtros e exportação para planilha (CSV)</li>
+            </ul>
+            <ul class="tags"><li>Node.js</li><li>Express</li><li>Banco de dados</li><li>JavaScript</li></ul>
+          </div>
+        </article>
+
+        <article class="projeto">
+          <button class="projeto-imagem" data-galeria="conecta" aria-label="Ver telas do ConectaSaúde">
+            <img src="img/conecta-1.jpg" alt="Tela inicial do ConectaSaúde com escolha de tema e dificuldade" loading="lazy" />
+            <span class="ver-mais">Ver telas</span>
+          </button>
+          <div class="projeto-info">
+            <p class="projeto-tipo">Plataforma educativa · Escolas</p>
+            <h3>ConectaSaúde</h3>
+            <p>Plataforma educativa sobre saúde para escolas. Alunos aprendem jogando perguntas — sozinhos ou contra um colega — e professores acompanham as turmas.</p>
+            <ul class="destaques">
+              <li>Jogo de perguntas com níveis de dificuldade</li>
+              <li>Painéis para aluno, professor e administrador</li>
+              <li>Login com confirmação em duas etapas</li>
+            </ul>
+            <ul class="tags"><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Arquitetura MVC</li></ul>
+          </div>
+        </article>
+
+        <article class="projeto projeto-invertido">
+          <button class="projeto-imagem" data-galeria="autoclean" aria-label="Ver telas do AutoClean">
+            <img src="img/autoclean-1.jpg" alt="Tela de agendamento do site do lava-rápido AutoClean" loading="lazy" />
+            <span class="ver-mais">Ver telas</span>
+          </button>
+          <div class="projeto-info">
+            <p class="projeto-tipo">Site com agendamento · Lava-rápido</p>
+            <h3>AutoClean — Lava-Rápido</h3>
+            <p>Site para lava-rápido com catálogo de serviços e preços, onde o cliente agenda a lavagem online e escolhe só entre os horários livres.</p>
+            <ul class="destaques">
+              <li>Agendamento online em poucos passos</li>
+              <li>Horários ocupados bloqueados automaticamente</li>
+              <li>Cliente consulta e cancela os próprios agendamentos</li>
+            </ul>
+            <ul class="tags"><li>React</li><li>Vite</li><li>JavaScript</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section class="secao" id="processo">
+      <div class="container">
+        <header class="secao-cabecalho">
+          <p class="sobretitulo">Como trabalhamos</p>
+          <h2>Simples, do começo ao fim</h2>
+        </header>
+        <ol class="passos">
+          <li><span>01</span><h3>Conversa</h3><p>Entendemos seu negócio e o que você precisa.</p></li>
+          <li><span>02</span><h3>Proposta</h3><p>Você recebe o escopo, o prazo e o valor, sem surpresas.</p></li>
+          <li><span>03</span><h3>Desenvolvimento</h3><p>Mostramos o andamento e ajustamos com você.</p></li>
+          <li><span>04</span><h3>No ar</h3><p>Publicamos o projeto e seguimos dando suporte.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="secao" id="contato">
+      <div class="container">
+        <div class="contato-caixa">
+          <div class="contato-texto">
+            <p class="sobretitulo">Contato</p>
+            <h2>Vamos tirar sua ideia do papel?</h2>
+            <p>Conte um pouco sobre o seu projeto. Respondemos rápido e o orçamento não tem compromisso.</p>
+            <ul class="contato-canais">
+              <!-- TROCAR: coloque aqui o WhatsApp, e-mail e Instagram reais -->
+              <li><span>WhatsApp</span><a href="https://wa.me/5500000000000" target="_blank" rel="noopener">(00) 00000-0000</a></li>
+              <li><span>E-mail</span><a href="mailto:contato@exemplo.com">contato@exemplo.com</a></li>
+              <li><span>Instagram</span><a href="https://instagram.com/" target="_blank" rel="noopener">@teste</a></li>
+            </ul>
+          </div>
+          <form class="formulario" id="formulario">
+            <label>Seu nome<input name="nome" required placeholder="Como podemos te chamar?" /></label>
+            <label>O que você precisa?
+              <select name="tipo">
+                <option>Site institucional</option>
+                <option>Landing page</option>
+                <option>Sistema web</option>
+                <option>Ainda não sei</option>
+              </select>
+            </label>
+            <label>Conte um pouco<textarea name="mensagem" rows="4" required placeholder="Ex.: tenho uma padaria e quero um site com cardápio"></textarea></label>
+            <button class="botao botao-largo" type="submit">Enviar pelo WhatsApp</button>
+            <small>Ao enviar, o WhatsApp abre com a mensagem pronta.</small>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <a href="#inicio" class="marca"><span class="marca-icone" aria-hidden="true">&lt;/&gt;</span><span>Teste<span class="ponto">.</span></span></a>
+      <p>© <span id="ano"></span> Teste. Sites e sistemas sob medida.</p>
+    </div>
+  </footer>
+
+  <!-- Galeria de imagens -->
+  <dialog class="galeria" id="galeria" aria-label="Telas do projeto">
+    <button class="galeria-fechar" aria-label="Fechar">×</button>
+    <button class="galeria-seta anterior" aria-label="Imagem anterior">‹</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+    <button class="galeria-seta proxima" aria-label="Próxima imagem">›</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

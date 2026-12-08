@@ -1,0 +1,13 @@
+SITE DA EMPRESA (nome provisório: "Teste")
+
+Para abrir: dê dois cliques em index.html.
+
+O QUE TROCAR QUANDO TIVEREM OS DADOS REAIS
+1. Nome da empresa: em index.html, procure "Teste" e troque pelo nome.
+2. WhatsApp, e-mail e Instagram: em index.html, procure o comentário "TROCAR".
+3. Número do WhatsApp do formulário: em script.js, na primeira linha (WHATSAPP = "55" + DDD + número, só números).
+4. Cores: em style.css, no bloco ":root" (no topo do arquivo).
+
+IMAGENS
+As imagens dos projetos ficam na pasta img. Os prints foram tirados com dados fictícios.
+Para trocar uma imagem, substitua o arquivo mantendo o mesmo nome.
