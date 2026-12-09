@@ -14,12 +14,17 @@ const GALERIAS = {
   conecta: [
     ["img/conecta-1.jpg", "Tela inicial do aluno: tema, dificuldade e modo de jogo"],
     ["img/conecta-2.jpg", "Login com confirmação em duas etapas"],
+    ["img/conecta-celular.jpg", "Versão para celular"],
   ],
   autoclean: [
     ["img/autoclean-1.jpg", "Formulário de agendamento"],
     ["img/autoclean-2.jpg", "Catálogo de serviços e preços"],
+    ["img/autoclean-celular.jpg", "Versão para celular"],
   ],
 };
+
+// Links de WhatsApp usam o número configurado acima
+document.querySelectorAll('a[href^="https://wa.me/"]').forEach((a) => (a.href = `https://wa.me/${WHATSAPP}`));
 
 // Ano no rodapé
 document.getElementById("ano").textContent = new Date().getFullYear();
@@ -40,10 +45,12 @@ menu.querySelectorAll("a").forEach((a) =>
 
 // Borda no topo ao rolar
 const topo = document.getElementById("topo");
-addEventListener("scroll", () => topo.classList.toggle("rolado", scrollY > 10), { passive: true });
+const marcarTopo = () => topo.classList.toggle("rolado", scrollY > 40);
+addEventListener("scroll", marcarTopo, { passive: true });
+marcarTopo();
 
 // Animação ao aparecer na tela
-const alvos = document.querySelectorAll(".servico, .projeto, .passos li, .contato-caixa, .secao-cabecalho");
+const alvos = document.querySelectorAll(".vantagem, .lista-servicos li, .projeto, .passos li, .duvidas details, .contato-caixa, .secao-cabecalho, .chamada-conteudo");
 if ("IntersectionObserver" in window) {
   const obs = new IntersectionObserver(
     (itens) => itens.forEach((i) => i.isIntersecting && (i.target.classList.add("visivel"), obs.unobserve(i.target))),
