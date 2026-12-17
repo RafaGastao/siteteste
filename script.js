@@ -1,5 +1,5 @@
-// ===== CONFIGURAÇÃO — troque pelo número real (só números, com 55 + DDD) =====
-const WHATSAPP = "5500000000000";
+// ===== CONFIGURAÇÃO — número do WhatsApp da Suptec (só números, com 55 + DDD) =====
+const WHATSAPP = "5511997486668";
 
 // Imagens de cada projeto (pasta img)
 const GALERIAS = {
